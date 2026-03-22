@@ -1,0 +1,98 @@
+# 🚀 Roadmap de Carreira em Tecnologia (Full Stack / QA)
+
+Este repositório contém meu plano de estudos de **120 dias** para iniciar na carreira de **Desenvolvedor Full Stack/QA**, com foco em **Python, GitHub, JavaScript, C# e SQL Server**.  
+O objetivo é conquistar o **primeiro emprego em tecnologia**, construindo portfólio público e consolidando fundamentos.
+
+---
+
+## 📅 Estrutura do Roadmap (120 dias)
+
+### Mês 1 - GitHub & Fundamentos
+- Criar conta e configurar repositórios no GitHub
+- Aprender Git (commits, branches, merge, pull requests)
+- Fundamentos de Python (variáveis, funções, loops)
+- Estruturas de dados em Python
+
+### Mês 2 - Frontend & APIs
+- HTML, CSS e JavaScript básicos
+- Publicar pequenos projetos no GitHub
+- Criar APIs simples com Flask/Django
+- Uso de GitHub para colaboração (forks, issues, pull requests)
+
+### Mês 3 - Qualidade & Testes
+- Bancos de dados relacionais (SQL Server)
+- CRUD básico com Python + SQL
+- Testes unitários com PyTest
+- Automação de testes com Selenium
+- Integração contínua com GitHub Actions
+
+### Mês 4 - Portfólio & Entrevistas
+- Desenvolver projeto Full Stack com testes automatizados
+- Publicar e documentar no GitHub (README, Wiki, Issues)
+- Revisar conceitos de QA e boas práticas
+- Simular entrevistas técnicas e comportamentais
+
+---
+
+## 🧠 Mapa de Skills
+
+**Core Skills:**
+- Git/GitHub
+- Python
+- HTML, CSS, JavaScript
+- SQL Server
+
+**Complementares:**
+- Testes automatizados (PyTest, Selenium)
+- CI/CD com GitHub Actions
+- Comunicação e documentação técnica
+
+---
+
+## 🚀 Projeto de Portfólio
+
+**Nome:** Aplicação de Gerenciamento de Tarefas  
+**Descrição:** CRUD completo com frontend + backend em Python, banco de dados SQL Server e testes automatizados.  
+**Entregáveis:**
+- Código funcional no GitHub
+- Testes unitários e de integração
+- Deploy em ambiente gratuito (Heroku/Netlify)
+- README detalhado
+
+---
+
+## 🎓 Cursos YouTube Recomendados
+
+### JavaScript
+- Curso em Vídeo – JavaScript para Iniciantes
+- Programação Dinâmica – JavaScript Básico
+- Dev Aprender – JavaScript Completo ES6
+
+### C#
+- CFBCursos – Curso Completo de C#
+- Balta.io – C# do Zero
+- Macoratti – C# para Iniciantes
+
+### SQL Server
+- Bóson Treinamentos – SQL Server Básico
+- Hashtag Treinamentos – SQL Server para Iniciantes
+- Curso em Vídeo – Banco de Dados SQL Server
+
+---
+
+## 💬 Roteiro de Entrevistas
+
+**Perguntas comuns:**
+1. Como você usa GitHub no dia a dia?  
+2. O que você já desenvolveu em Python?  
+3. Como você garante a qualidade do código?  
+4. O que você faz quando encontra um bug difícil?  
+5. Por que quer trabalhar como Full Stack/QA?  
+
+---
+
+## ✨ Observação Final
+
+O mais importante é a **constância**. Este roadmap foi planejado para 120 dias com 18h semanais de estudo.  
+Cada semana tem entregáveis claros e todos os projetos devem ser publicados no GitHub para compor o portfólio.
+
